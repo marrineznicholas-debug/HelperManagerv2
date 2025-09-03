@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🔍 Помощник в деле</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles/main.css">
+    <link rel="stylesheet" href="styles/modal.css">
+    <!-- Добавьте Firebase SDK -->
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-app-compat.js"></script>
+    <script src="https://www.gstatic.com/firebasejs/9.22.0/firebase-firestore-compat.js"></script>
+</head>
+<body>
+    <!-- Добавьте индикатор онлайн статуса -->
+    <div class="online-status" id="onlineStatus">
+        <span class="status-dot"></span>
+        <span class="status-text">Подключение...</span>
+    </div>
+
+    <!-- Остальная часть вашего HTML кода остается без изменений -->
+    <div class="bg-grid"></div>
+    <div class="bg-animation">
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+        <div class="bg-circle"></div>
+    </div>
+    
+    <header>
+        <h1>Помощник в деле</h1>
+        <p class="subtitle">Разбираем репорты с пристрастием и чувством юмора</p>
+        <p class="realtime-info">🔴 Режим реального времени - все изменения видны всем пользователям</p>
+    </header>
+
+    <!-- ... остальной HTML код ... -->
+
+    <script src="scripts/utils.js"></script>
+    <script src="scripts/firebase-config.js"></script> <!-- Новый файл с конфигурацией Firebase -->
+    <script src="scripts/realtime.js"></script> <!-- Новый файл для реального времени -->
+    <script src="scripts/modal.js"></script>
+    <script src="scripts/main.js"></script>
+</body>
+</html>
